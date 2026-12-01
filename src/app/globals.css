@@ -1,0 +1,99 @@
+/* Tonight — white, plain sans-serif, monospace for times. */
+
+:root {
+  --bg: #ffffff;
+  --fill: #f4f4f2;
+  --ink: #16191a;
+  --ink-2: #3b4042;
+  --muted: #6e7476;
+  --rule: #e7e7e5;
+  --line: #d4d6d5;
+  --accent: #0f5e5a;
+  --accent-soft: #e6f0ef;
+  --ok: #1a7f37;
+  --warn: #9a6700;
+  --bad: #c62828;
+  --bubble-them: #e9e9eb;
+  --bubble-me: #0a7cff;
+
+  --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --radius: 12px;
+  --gutter: 20px;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+
+a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+img, video { max-width: 100%; display: block; }
+
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; margin: 0; }
+
+/* Small grey line above a heading. */
+.kicker { font-size: 15px; color: var(--muted); }
+.mono { font-family: var(--mono); font-size: 0.88em; }
+
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+
+/* ─── buttons & fields ─────────────────────────────────────────────────── */
+
+.btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  font: 600 16px/1 var(--font);
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.btn:active { opacity: 0.85; }
+.btn:disabled { opacity: 0.4; cursor: default; }
+.btn-accent { /* primary: same as .btn */ }
+.btn-ghost { background: var(--bg); color: var(--accent); border-color: var(--accent); }
+.btn-small { min-height: 36px; padding: 0 14px; font-size: 14px; font-weight: 500; }
+.btn-block { width: 100%; }
+
+.field { display: grid; gap: 6px; }
+.field > span { font-size: 15px; font-weight: 600; }
+.field small { color: var(--muted); font-size: 14px; }
+
+input[type="text"], input[type="tel"], input[type="password"], input[type="number"],
+input[type="date"], select, textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 17px/1.35 var(--font);
+}
+textarea { min-height: 96px; resize: vertical; }
+input:focus-visible, select:focus-visible, textarea:focus-visible, .btn:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.error { color: var(--bad); font-size: 15px; }
+.notice { color: var(--ok); font-size: 15px; }

@@ -1,0 +1,54 @@
+.wrap { display: grid; grid-template-columns: minmax(240px, 320px) 1fr; gap: 28px; align-items: start; }
+@media (max-width: 760px) { .wrap { grid-template-columns: 1fr; } }
+
+.side { display: grid; gap: 14px; }
+.h1 { font-size: 28px; }
+.inline { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.check { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; }
+
+.phone {
+  max-width: 420px;
+  width: 100%;
+  justify-self: center;
+  border: 1px solid var(--rule);
+  border-radius: 28px;
+  background: var(--bg);
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  height: min(720px, 80dvh);
+}
+.screen { overflow-y: auto; padding: 18px 14px; display: flex; flex-direction: column; gap: 8px; }
+.empty { margin: auto; color: var(--muted); text-align: center; font-size: 15px; }
+
+.them, .me { display: flex; flex-direction: column; gap: 4px; max-width: 82%; }
+.them { align-self: flex-start; align-items: flex-start; }
+.me { align-self: flex-end; align-items: flex-end; }
+.bubble {
+  padding: 9px 13px;
+  border-radius: 18px;
+  font-size: 15.5px;
+  line-height: 1.38;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.them .bubble { background: var(--bubble-them); color: var(--ink); border-bottom-left-radius: 6px; }
+.me .bubble { background: var(--bubble-me); color: #fff; border-bottom-right-radius: 6px; }
+.bubble a { color: inherit; }
+.mms { width: 220px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; }
+.meta { font-size: 11px; color: var(--muted); padding: 0 6px; }
+
+.quick { display: flex; gap: 6px; overflow-x: auto; padding: 8px 12px; border-top: 1px solid var(--rule); scrollbar-width: none; }
+.chip {
+  flex: none;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  color: var(--ink);
+  font: 600 13px var(--font);
+  cursor: pointer;
+}
+.chip:disabled { opacity: 0.5; }
+.compose { display: flex; gap: 8px; padding: 10px 12px calc(env(safe-area-inset-bottom) + 10px); border-top: 1px solid var(--rule); }
+.compose input { min-height: 40px; padding: 8px 14px; border-radius: 999px; font-size: 15px; }

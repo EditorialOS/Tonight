@@ -1,0 +1,72 @@
+.page {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 44px) var(--gutter) calc(env(safe-area-inset-bottom) + 40px);
+}
+
+.masthead { margin-bottom: 18px; }
+.wordmark { font-size: 44px; letter-spacing: -0.035em; line-height: 1; }
+.tagline { margin: 8px 0 0; font-size: 19px; color: var(--muted); }
+
+.lede { font-size: 18px; line-height: 1.5; margin: 0 0 28px; color: var(--ink-2); }
+
+/* The day, like the storyboard: time on the left in mono, then what happens. */
+.day { list-style: none; margin: 0 0 36px; padding: 0; display: grid; gap: 4px; }
+.day li {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+}
+.day li:first-child { border: 1px solid var(--rule); }
+.time { font-family: var(--mono); font-size: 14px; color: var(--ink-2); padding-top: 2px; }
+.what { display: grid; gap: 2px; }
+.what strong { font-size: 16px; }
+.what span { font-size: 14px; color: var(--muted); }
+
+.card { border: 1px solid var(--rule); border-radius: var(--radius); padding: 22px 18px; }
+.cardTitle { font-size: 22px; margin-bottom: 18px; }
+
+.form { display: grid; gap: 18px; }
+
+.choice { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+.choice legend { font-size: 15px; font-weight: 600; margin-bottom: 6px; padding: 0; }
+
+.segmented { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.segmented button {
+  min-height: 48px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font: 500 16px var(--font);
+  cursor: pointer;
+}
+.segmented button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+
+.consent {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 10px;
+  align-items: start;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.consent input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--accent); }
+
+.honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; opacity: 0; }
+
+.done { display: grid; gap: 8px; }
+.done p { margin: 0; }
+.doneTitle { font-size: 22px; font-weight: 700; }
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 36px;
+  font-size: 14px;
+  color: var(--muted);
+}
